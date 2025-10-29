@@ -1,0 +1,22 @@
+# Core Deep Learning Framework
+torch>=2.0.0
+torchvision>=0.15.0
+
+# Transformers and HuggingFace
+transformers>=4.35.0
+datasets>=2.14.0
+huggingface-hub>=0.19.0
+
+# Image Processing
+Pillow>=10.0.0
+
+# Core Utilities
+numpy>=1.24.0
+requests>=2.31.0
+python-dotenv>=1.0.0
+
+# Training and Fine-tuning
+accelerate>=0.24.0
+peft>=0.7.0
+bitsandbytes>=0.41.0
+trl>=0.7.0
